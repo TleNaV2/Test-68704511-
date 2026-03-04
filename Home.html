@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Go2upSkills</title>
+    <!-- ใช้ Bootstrap 5 ตามเงื่อนไขข้อสอบ -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ส่วนของเมนูนำทาง (Navbar) ที่ดึงมาจาก menu.html ด้วย JavaScript -->
+    <div id="menu-container"></div>
+
+    <!-- ส่วนที่ 1: แสดงภาพโปรโมทคอร์สออนไลน์ (banner.png) -->
+    <div class="container-fluid p-0">
+        <img src="img/banner.png" class="img-fluid w-100" alt="Banner Go2upSkills" style="height: 400px; object-fit: cover;">
+    </div>
+
+    <!-- ส่วนที่ 2: โลโก้ ข้อความแนะนำ และปุ่มลิงก์ -->
+    <div class="container text-center my-5">
+        <img src="img/logo1.png" alt="Logo" class="mb-3" style="max-width: 300px;">
+        <p class="text-muted mx-auto my-4" style="max-width: 800px;">
+            "Go2upSkills Thailand's no.1 online course platform. We provide a platform for experts of any profession to create courses that can be offered to the public. With Go2upSkills, anybody can teach and learn online anytime, anywhere."
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+            <!-- ปุ่มที่ลิงก์ไปยังหน้า Course และ Register -->
+            <a href="Course.html" class="btn btn-primary">Courses</a>
+            <a href="Register.html" class="btn btn-outline-secondary">Register</a>
+        </div>
+    </div>
+
+    <!-- ส่วนที่ 3: แสดงภาพประกอบเนื้อหาเพิ่มเติม -->
+    <div class="container mb-5">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <img src="img/c7.png" class="img-fluid rounded shadow-sm" alt="Learning Image">
+            </div>
+            <div class="col-md-6">
+                <img src="img/c8.png" class="img-fluid rounded shadow-sm" alt="Student Image">
+            </div>
+        </div>
+    </div>
+
+    <!-- ส่วนที่ 4: แสดงตัวอย่างคอร์สออนไลน์ (Our Courses) -->
+    <div class="container my-5 text-center">
+        <h3 class="mb-4">Our Courses</h3>
+        <div class="row g-4">
+            <!-- คอร์สที่ 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-start">
+                    <img src="img/c1.png" class="card-img-top" alt="Course 1" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="text-muted mb-1" style="font-size: 1.1rem; font-weight: bold; color: #333;">Course 1</h6>
+                        <p class="card-text small" style="font-size: 0.875rem; color: #555;">Learn the basics of web development.</p> 
+                    </div>
+                </div>
+            </div>
+            <!-- คอร์สที่ 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-start">
+                    <img src="img/c2.png" class="card-img-top" alt="Course 2" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="text-muted mb-1" style="font-size: 1.1rem; font-weight: bold; color: #333;">Course 2</h6>
+                        <p class="card-text small" style="font-size: 0.875rem; color: #555;">Advance your knowledge in Python programming.</p> 
+                    </div>
+                </div>
+            </div>
+            <!-- คอร์สที่ 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm text-start">
+                    <img src="img/c3.png" class="card-img-top" alt="Course 3" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="text-muted mb-1" style="font-size: 1.1rem; font-weight: bold; color: #333;">Course 3</h6>
+                        <p class="card-text small" style="font-size: 0.875rem; color: #555;">Master data analysis with Power BI.</p> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ส่วนที่ 5: ข้อมูลส่วน Footer -->
+    <footer class="bg-light text-center py-4 border-top">
+        <p class="mb-0" style="font-size: 0.875rem; color: #888;">
+            © 2024 OnlineCourses. All rights reserved. by [68704511] [ธนบดี สีละออง]
+        </p> 
+    </footer>
+
+    <!-- เรียกใช้งาน JavaScript จัดการเมนูและ Bootstrap -->
+    <script src="js/menu.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
